@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- Portfolio content (profile, links, projects) lives in src/lib/portfolio-data.ts; edit there, not in JSX. Why: one place for placeholders.
+- Single-page portfolio with hash-anchor sections in src/routes/index.tsx, as requested by the owner.
